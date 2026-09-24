@@ -1,0 +1,24 @@
+# Qwen model
+Qwen3-8B/
+
+# Raw / processed datasets
+data/sarcasm-detection-dataset.csv
+data/processed/
+
+# Large generated experiment outputs
+results/
+experiments/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
