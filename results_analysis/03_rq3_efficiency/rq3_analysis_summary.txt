@@ -1,0 +1,39 @@
+RQ3 — DEMONSTRATION EFFICIENCY ANALYSIS
+======================================================================
+
+Research question:
+Can relevance-based demonstration selection achieve strong sarcasm-detection performance with a smaller demonstration budget than random selection?
+
+ZERO-SHOT BASELINE
+Zero-shot positive-class F1: 74.48%
+
+PEAK PERFORMANCE
+Random: 79.05% F1 at 1-shot
+Relevant: 84.46% F1 at 5-shot
+Relevant+Diverse: 84.63% F1 at 3-shot
+
+OBSERVED PEAK GAINS OVER ZERO-SHOT
+Random: +4.58 pp
+Relevant: +9.98 pp
+Relevant+Diverse: +10.15 pp
+
+CROSS-BUDGET STATISTICAL ANALYSIS
+14 of 14 cross-budget comparisons were significant after Holm correction.
+All tested cross-budget comparisons involved the same 1,618 test instances and therefore used paired prediction-level analyses.
+
+KEY EFFICIENCY COMPARISONS
+Relevant 1-shot vs Random 20-shot: F1 difference = +2.48 pp; 95% CI = [+0.87, +4.08] pp; Holm-adjusted p = 3.761e-06
+Relevant+Diverse 1-shot vs Random 20-shot: F1 difference = +2.12 pp; 95% CI = [+0.51, +3.73] pp; Holm-adjusted p = 3.057e-05
+Relevant 3-shot vs Random 20-shot: F1 difference = +6.07 pp; 95% CI = [+4.62, +7.58] pp; Holm-adjusted p = 4.679e-17
+Relevant+Diverse 3-shot vs Random 20-shot: F1 difference = +6.62 pp; 95% CI = [+5.17, +8.08] pp; Holm-adjusted p = 6.366e-20
+
+INTERPRETATION
+The results show that relevance-based demonstration selection achieves higher observed positive-class F1 than random selection across the tested shot budgets.
+The relevance-based strategies reach their highest observed F1 with relatively small demonstration budgets: 5-shot for Relevant and 3-shot for Relevant+Diverse.
+Importantly, low-shot relevance-based conditions also significantly outperform several higher-budget Random conditions in paired comparisons, including comparisons against the 20-shot Random condition.
+These findings support an efficiency advantage of relevance-based demonstration selection under the tested experimental conditions. The results do not establish that additional demonstrations intrinsically cause performance degradation; the observed curves only show that increasing the demonstration budget did not produce monotonic F1 improvement.
+
+METHODOLOGICAL NOTE
+The analysis uses positive-class F1 as the primary metric. Statistical comparisons use paired bootstrap confidence intervals and exact McNemar tests, with Holm correction for multiple comparisons.
+
+RQ3 COMPLETE.

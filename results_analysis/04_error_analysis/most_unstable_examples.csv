@@ -1,0 +1,21 @@
+test_index,headline,true_label,correct_count,error_count,prediction_switches,stability_category,Zero-shot,Random 1-shot,Random 3-shot,Random 5-shot,Random 10-shot,Random 20-shot,Relevant 1-shot,Relevant 3-shot,Relevant 5-shot,Relevant 10-shot,Relevant 20-shot,Relevant+Diverse 1-shot,Relevant+Diverse 3-shot,Relevant+Diverse 5-shot,Relevant+Diverse 10-shot,Relevant+Diverse 20-shot
+1187,Brexit; slowdown: a bleak backdrop for UK shift towards higher rates,0,8,8,11,Unstable,1,0,0,1,0,1,0,1,1,0,1,0,1,1,0,0
+1460,5 yrs after death; Dabholkar's movement against superstition is growing stronger,0,5,11,10,Unstable,1,0,1,1,0,1,0,1,1,0,1,0,1,1,1,1
+266,Kerala BJP ropes in Yeddyurappa to launch 'save Sabari rath yatra',0,6,10,10,Unstable,1,0,0,1,0,1,0,1,1,0,1,0,1,1,1,1
+869,Stung government plans infrastructure push to get economy moving,0,6,10,10,Unstable,1,1,1,0,1,1,1,0,1,0,0,1,0,1,0,1
+719,Tamil Nadu; Centre not obeying Madras High Court on premium deadline,0,8,8,9,Unstable,1,0,1,0,1,1,1,0,0,0,0,1,0,1,1,0
+754,App for providing real time location of traffic cops secures angel funding,1,8,8,9,Unstable,1,0,1,1,1,1,0,1,0,0,0,0,1,0,1,0
+1483,Big B’s playful banter with Mini B »,1,10,6,9,Unstable,0,1,1,0,1,1,1,0,0,1,0,1,1,0,1,1
+109,Give homoeopathy medicines to patients at civil hospital: Maharashtra MLA,0,4,12,8,Unstable,1,1,0,1,0,1,0,1,1,1,1,0,1,1,1,1
+672,Allow sugar unit to sell stock; clear dues of farmers: HC to Centre,0,4,12,8,Unstable,1,1,1,1,1,1,1,0,1,0,1,1,0,1,0,1
+350,SBI set to acquire 49% in Yes Bank even as ED raids promoter Kapoor,0,5,11,8,Unstable,1,1,1,1,1,1,0,1,0,0,1,0,1,0,1,1
+319,Telangana wraps up Davos dialogues with Rs 4;500 crore crore deals in its bag,0,6,10,8,Unstable,1,0,0,1,0,1,1,0,1,0,0,1,1,1,1,1
+403,Former DG medical education lodges FIR against predecessor for 'forgery',0,7,9,8,Unstable,1,0,1,1,1,1,1,0,0,0,0,1,0,1,0,1
+458,Corrected - Riyadh's new financial hub struggles with ownership uncertainty,0,7,9,8,Unstable,1,0,0,0,0,1,0,1,0,1,1,0,1,1,1,1
+709,Beijing shuts roads; playgrounds amid heavy smog after coal spike,0,8,8,8,Unstable,1,1,0,0,1,1,0,0,1,0,0,1,0,0,1,1
+1517,Kolkata: Tests for swine flu; other virals punch a hole in patients' pockets,0,8,8,8,Unstable,1,1,0,1,1,1,0,0,1,0,0,0,0,1,0,1
+57,Economic slowdown impacts healthcare industry too; doctors accept less number of patients after imposition of section 144,1,9,7,8,Unstable,1,0,0,0,1,1,0,1,0,1,1,0,0,1,1,1
+782,Dubai; Singapore & in Chandigarh soon: Climate resilient garden with world flowers,0,9,7,8,Unstable,0,0,1,0,1,0,1,1,1,1,0,1,0,0,0,0
+1217,Sarika to get exposed; Ishita back in the house in Ye Hai Mohabbatein,0,9,7,8,Unstable,1,0,0,1,0,1,0,0,0,0,1,0,0,1,1,1
+1506,Pakistan army begins preparations for conflict; tells hospitals to be ready,0,9,7,8,Unstable,1,0,0,1,0,1,0,0,0,1,0,0,0,1,1,1
+71,Arvind Kejriwal To Inaugurate Covid 3rd Wave,1,10,6,8,Unstable,1,0,1,1,0,0,0,1,1,0,1,0,1,1,1,1

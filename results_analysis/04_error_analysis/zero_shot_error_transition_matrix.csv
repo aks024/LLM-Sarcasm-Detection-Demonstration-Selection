@@ -1,0 +1,17 @@
+condition,strategy,shots,ZS_FP_to_correct,ZS_FP_to_FP,ZS_FP_to_FN,ZS_FN_to_correct,ZS_FN_to_FN,ZS_FN_to_FP,ZS_correct_to_error,ZS_correct_to_correct
+Zero-shot,Zero-shot,0,0,117,0,0,7,0,0,24
+Random 1-shot,Random,1,9,108,0,1,6,0,3,21
+Random 3-shot,Random,3,9,108,0,1,6,0,2,22
+Random 5-shot,Random,5,4,113,0,0,7,0,1,23
+Random 10-shot,Random,10,8,109,0,1,6,0,2,22
+Random 20-shot,Random,20,0,117,0,1,6,0,1,23
+Relevant 1-shot,Relevant,1,10,107,0,1,6,0,4,20
+Relevant 3-shot,Relevant,3,9,108,0,0,7,0,1,23
+Relevant 5-shot,Relevant,5,6,111,0,0,7,0,3,21
+Relevant 10-shot,Relevant,10,12,105,0,1,6,0,3,21
+Relevant 20-shot,Relevant,20,7,110,0,0,7,0,1,23
+Relevant+Diverse 1-shot,Relevant+Diverse,1,9,108,0,1,6,0,4,20
+Relevant+Diverse 3-shot,Relevant+Diverse,3,8,109,0,1,6,0,1,23
+Relevant+Diverse 5-shot,Relevant+Diverse,5,2,115,0,0,7,0,1,23
+Relevant+Diverse 10-shot,Relevant+Diverse,10,5,112,0,1,6,0,0,24
+Relevant+Diverse 20-shot,Relevant+Diverse,20,2,115,0,1,6,0,1,23

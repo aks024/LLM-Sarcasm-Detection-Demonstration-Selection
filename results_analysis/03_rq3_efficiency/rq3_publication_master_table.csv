@@ -1,0 +1,4 @@
+Strategy,Peak shots,Peak F1 (%),Accuracy at peak (%),Precision at peak (%),Recall at peak (%),Gain vs zero-shot (pp)
+Random,1,79.05,77.56,74.21,84.57,4.58
+Relevant,5,84.46,82.26,75.22,96.3,9.98
+Relevant+Diverse,3,84.63,82.45,75.34,96.54,10.15

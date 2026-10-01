@@ -1,0 +1,16 @@
+shot_size,comparison,strategy_a,strategy_b,f1_difference,ci_lower,ci_upper,ci_excludes_zero
+1,Relevant - Random,Relevant,Random,1.4409957551183017,-0.2881949342887074,3.181637017420725,False
+1,Relevant+Diverse - Random,Relevant+Diverse,Random,1.0810159684943477,-0.66593105050196,2.82544729716144,False
+1,Relevant+Diverse - Relevant,Relevant+Diverse,Relevant,-0.359979786623954,-0.7364701222642276,-0.024537682773436483,True
+3,Relevant - Random,Relevant,Random,5.480702793406378,3.865175001413469,7.14505091757368,True
+3,Relevant+Diverse - Random,Relevant+Diverse,Random,6.021828334531909,4.4455589082617895,7.639838193012078,True
+3,Relevant+Diverse - Relevant,Relevant+Diverse,Relevant,0.5411255411255311,-0.5233796884665907,1.6433278906406248,False
+5,Relevant - Random,Relevant,Random,6.131478850910743,4.627884371875782,7.628239329038388,True
+5,Relevant+Diverse - Random,Relevant+Diverse,Random,5.537711642362808,4.061290231368968,7.0527774610223455,True
+5,Relevant+Diverse - Relevant,Relevant+Diverse,Relevant,-0.5937672085479351,-1.5436369679224735,0.3834355793381541,False
+10,Relevant - Random,Relevant,Random,4.540176474984814,3.122031269814734,5.9684551467046205,True
+10,Relevant+Diverse - Random,Relevant+Diverse,Random,4.529093181502564,3.1210760174494068,5.989900647561199,True
+10,Relevant+Diverse - Relevant,Relevant+Diverse,Relevant,-0.011083293482250234,-0.9280641091414252,0.9133850670211058,False
+20,Relevant - Random,Relevant,Random,5.0637867554507165,3.691269237815441,6.431060565208018,True
+20,Relevant+Diverse - Random,Relevant+Diverse,Random,4.416072514232027,3.125153165937685,5.72663237848254,True
+20,Relevant+Diverse - Relevant,Relevant+Diverse,Relevant,-0.6477142412186887,-1.4820953211981125,0.1719880256905782,False

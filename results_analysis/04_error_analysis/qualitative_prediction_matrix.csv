@@ -1,0 +1,149 @@
+test_index,true_label,headline,qualitative_category,correct_count,error_count,prediction_switches,Zero-shot,Random 1-shot,Random 3-shot,Random 5-shot,Random 10-shot,Random 20-shot,Relevant 1-shot,Relevant 3-shot,Relevant 5-shot,Relevant 10-shot,Relevant 20-shot,Relevant+Diverse 1-shot,Relevant+Diverse 3-shot,Relevant+Diverse 5-shot,Relevant+Diverse 10-shot,Relevant+Diverse 20-shot
+6,0,Trolling SRK because his cousin is contesting elections in Pakistan is reprehensible,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+17,0,Common uncivil code: The elections have become a slanging match of swear words,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+27,0,Delhi Unlock: In first week; monuments see abysmally low footfall,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+38,0,Beyonce's choreographers make their Bollywood debut for free,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+56,0,'Threatened' by MLA; dulha storms municipal corporation with baaratis,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+60,0,Woman gets married to AI bot; shares he comes with no baggage,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+66,0,In 'ODF Panaji'; individual toilets being built more than a year later,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+73,0,My aspiration to occupy this post was facilitated by the Congress and Sonia Gandhi.,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+83,0,Bihar panchayat to minor girl: Don't approach cops; wait for 8 years and marry molester,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+98,0,Room to expand; but state stares at Rs 19;200cr tax burden on pet projects,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+100,0,North Korea notes 'warm talks' with South Korea's Moon; no mention of summit invitation,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+126,0,Hyderabad techie; who 'planned' to join IS; let off after counselling,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+130,0,George Clooney spotted in short battle tunic and gladiator sandals,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+139,0,cockfight arenas spring up lakhs trade hands as organisers flout ban,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+144,0,Cop who helped catch Kasab suspended for letting former Dawood aide go,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+157,0,Digvijay Singh praising me to create conflict: Sushma Swaraj,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+213,0,Tax evader fugitive Vijay Mallya blames Indian media for 'blasting' him,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+290,0,Rain damages crops in M'wada & Vidarbha; benefits Nashik farmers,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+306,0,UP: Netas need not study; educated spoil atmosphere; says minister,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+308,0,Irrefutable proofs that indicate Ramayana actually happened!,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+374,0,Killing tigers for genitals a new concern for MP: Panna royals wrote to PM for CBI probe,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+390,0,BJP parliamentary board rejig: Nitin Gadkari exclusion signal vis-a-vis RSS?,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+398,0,ISIS horror ends for Indian nurses; all 46 will be home today,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+417,0,Swami's visit accords Rachol seminary Archaeological Survey of India care,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+426,0,Scrap CCE; bring back class X examination; schoolchildren tell Smriti Irani,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+428,0,Attempt to portray false image of Punjab: Takht head Jathedar Giani Harpreet Singh,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+451,0,Indian diamantaires happy with De Beers not hiking rough prices,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+452,0,With cash cows contained in red zones; registrations fail to cheer,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+476,0,Braid-chopping: Attempt to set afire mentally challenged man,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+486,0,Imitating a stunt from the Aamir Khan's 'Ghulam' proved fatal for two minor boys in Kanpur,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+505,0,World rap - celebs who spoke openly about their personal batteles,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+520,0,Govt justifies move to drop questions on disability from NFHS-6; rights activists cry foul,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+526,0,naagins aashka goradia and fianc brent goble are on their pre wedding honeymoon see pics,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+540,0,'You've got a gift': 7 arrested by UP STF for helping gang of foreigners,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+553,0,959 junior colleges boast 100% results; just 11 score a duck,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+555,0,AAP's water; energy concerns admirable - but not best way: R K Pachauri,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+600,0,Mahim Shiv Sena corporator beats up truck drivers transporting chicken,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+605,0,Bihar: Nine held as three women tonsured; paraded half-naked in Muzaffarpur,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+608,0,What ban? Construction continues as Noida pollution level gets 'severe',Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+618,0,Kolkata metro disaster: From dingy slum rooms to AC hotel comfort in three hours,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+628,0,Pilots after Pence plane incident thought careers over -transcript,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+640,0,Meet the boys from Dharavi who've got India grooving to the sound of discarded slum waste,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+646,0,You are 'power hungry' and a 'cheat'; Digvijaya Singh says to Manohar Parrikar,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+662,0,Inaugurating project 2024? PM Modi showcases promises fulfilled,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+669,0,Finally; BMC gets birth report of Shah Rukh's surrogate baby,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+678,0,Photo : Hazel Keech tries to woo hubby Yuvraj Singh as he runs away!,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+680,0,Kochi: Cases spike; but flat residents callous about Covid protocols,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+688,0,Budget's infrastructure focus to bring 'achhe din' for RINL?,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+702,0,Slapped for voicing injustice; kid knocks on child panel's door,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+711,0,Padmavati row: Karni Sena changes stand; wants Mewar royalty to 'clear' movie,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+730,0,60 Chinese experts visiting desi mobile company told to leave India,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+745,0,5-year plans brought in by Congress not suited for India: Tamil Nadu governor R N Ravi,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+809,0,Setback for Jaypee buyers in plan to shore up votes for NBCC bid,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+831,0,VHP advises young cow vigilantes about how to handle cattle smugglers,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+840,0,SUV that killed 9 kids in Muzaffarpur was being driven by BJP neta,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+854,0,Singer Parno quoted posted naked baby bump picture of herself,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+860,0,For using satphone; 'Private secretary to Arabian prince' detained,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+872,0,5 hosps asked to pay back Covid patients what they overcharged,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+875,0,Prem; no longer a dark horse in the race for BJP CM candidate,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+914,0,Andrita confesses about Digant & Danish would like to go on a date with Roger Narayan!,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+951,0,Pakistan treating us like chumps: US Congressmen and experts,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+967,0,'Hoichoi Unlimited': This hilarious dialogue promo will double your excitement,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+998,0,Punjab government borrows Rs1;000 crore from market but salaries of staffers delayed again,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1026,0,Captain inciting farmers to save his face for not fulfilling promises,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1041,0,Bangalore boy in soup for 'calling' Pak foreign minister Hina Rabbani Khar,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1070,0,Instead of 'low-ranking civil servants'; allow tech hands to run ops: Railway engineers,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1128,0,Irked over fights between wife and mother; man jumps off fifth floor; dies,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1138,0,Weekend off averts tragedy as fire guts AIIMS teachers' block,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1162,0,Hat-trick to reverse West's pariah status for Narendra Modi?,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1185,0,Mocktale: After jokes on Sardars; people demand ban on other important things,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1194,0,Inflatable slipper will remind people about atrocities against women.,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1199,0,Geeta; who crossed to Pakistan by mistake as a kid; finally back after 10 years,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1212,0,Delhi gurdwaras to hail Indira Gandhi 's killers as martyrs?,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1237,0,To counter lotus in UP; Mohammad Azharuddin's marigold flicks for Congress,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1247,0,Cong has 'anti-national mindset'; must be taught 'lesson': BJP,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1260,0,Bareilly's DJ wale babus are mixing Despacito with Dhol Baje this Navaratra!,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1286,0,Railway bribery scam: Mamu will fix Kumar's posting; Singla boasted,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1296,0,'Love' for illegal constructions is killing legal property business,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1304,0,Mumbai: Jumbo centre at Mahalaxmi first to be packed up without seeing single patient,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1310,0,Talks on beefing up security fail; JJ resident docs to 'bunk' today too,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1315,0,Don't defend rape: Mulayam attracts court summons for blaming victims of gang rape,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1316,0,Sea link tragedy: Chartered accountant's kin decide to pardon cabbie,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1325,0,Alcoholic sets 2 children; wife afire before immolating himself,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1330,0,With no waste being processed; Sonsoddo dump scales new heights,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1333,0,15 years on; 300 Delhi Metro coaches to fight 'midlife crisis',Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1344,0,Bastar brooms storm Delhi market; Abujhmarh women set to expand business,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1384,0,flying air india from today get ready to shell out more for excess baggage,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1388,0,Know why Shahid Kapoor-Mira Rajput have still not named their newborn,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1402,0,Fear of failure hounds toppers after NU refuses to shift exam,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1415,0,Planting trees; cleaning streets are worship to God for this 60-year-old,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1432,0,Rahul Gandhi biggest buffoon in the country: Telangana CM K Chandrasekhar Rao,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1450,0,BJP MLA Madal Virupakshappa joins son in prison in Bengaluru,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1451,0,NTR TAKES THE BLACK LADY HOME AFTER 9 LONG YEARS; SAM WINS HER FOURTH,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1477,0,Tribals raise pitch for Sarna code; threaten to boycott census; NRC,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1489,0,Senior colleagues 'take turns to rape' executive after office party,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1491,0,Pet dog helps catch man who raped woman with learning difficulties,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1537,0,Bruhanmumbai Municipal Corporation dumps garbage on Kanjurmarg wetlands,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1549,0,Foreigners visit Tihar Jail; want same facilities in own jails,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1553,0,Gujarat boy lost; found; lost again: He changes name; sends package,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1582,0,'London is strange; suddenly it starts raining and then it gets sunny'; says Adah Sharma,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1597,0,Fans applaud Sreesanth after he stops cribbing in Bigg Boss 12; trends on Twitter,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+1598,0,CEOs have affairs but cos love to hide them; more women in senior roles may change matters,Persistent FP,0,16,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+328,1,Alia Bhatt Wishes Priyanka Chopra Ahead Of Mary Kom’s Pre-Quarterfinal Match,Persistent FN,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+850,1,2019: The Election That Could Change India,Persistent FN,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1149,1,Desi Parents And Their Expectations,Persistent FN,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1281,1,Man Caught Hiding A Tool Kit In His Car Trunk,Persistent FN,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1408,1,Nepal PM Oli Offers Mediation in India and China Issue,Persistent FN,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1542,1,When a 40-foot long whale washed ashore on Mumbai’s Juhu beach…,Persistent FN,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1187,0,Brexit; slowdown: a bleak backdrop for UK shift towards higher rates,Highly unstable,8,8,11,1,0,0,1,0,1,0,1,1,0,1,0,1,1,0,0
+1460,0,5 yrs after death; Dabholkar's movement against superstition is growing stronger,Highly unstable,5,11,10,1,0,1,1,0,1,0,1,1,0,1,0,1,1,1,1
+266,0,Kerala BJP ropes in Yeddyurappa to launch 'save Sabari rath yatra',Highly unstable,6,10,10,1,0,0,1,0,1,0,1,1,0,1,0,1,1,1,1
+869,0,Stung government plans infrastructure push to get economy moving,Highly unstable,6,10,10,1,1,1,0,1,1,1,0,1,0,0,1,0,1,0,1
+719,0,Tamil Nadu; Centre not obeying Madras High Court on premium deadline,Highly unstable,8,8,9,1,0,1,0,1,1,1,0,0,0,0,1,0,1,1,0
+754,1,App for providing real time location of traffic cops secures angel funding,Highly unstable,8,8,9,1,0,1,1,1,1,0,1,0,0,0,0,1,0,1,0
+1483,1,Big B’s playful banter with Mini B »,Highly unstable,10,6,9,0,1,1,0,1,1,1,0,0,1,0,1,1,0,1,1
+109,0,Give homoeopathy medicines to patients at civil hospital: Maharashtra MLA,Highly unstable,4,12,8,1,1,0,1,0,1,0,1,1,1,1,0,1,1,1,1
+672,0,Allow sugar unit to sell stock; clear dues of farmers: HC to Centre,Highly unstable,4,12,8,1,1,1,1,1,1,1,0,1,0,1,1,0,1,0,1
+350,0,SBI set to acquire 49% in Yes Bank even as ED raids promoter Kapoor,Highly unstable,5,11,8,1,1,1,1,1,1,0,1,0,0,1,0,1,0,1,1
+319,0,Telangana wraps up Davos dialogues with Rs 4;500 crore crore deals in its bag,Highly unstable,6,10,8,1,0,0,1,0,1,1,0,1,0,0,1,1,1,1,1
+403,0,Former DG medical education lodges FIR against predecessor for 'forgery',Highly unstable,7,9,8,1,0,1,1,1,1,1,0,0,0,0,1,0,1,0,1
+458,0,Corrected - Riyadh's new financial hub struggles with ownership uncertainty,Highly unstable,7,9,8,1,0,0,0,0,1,0,1,0,1,1,0,1,1,1,1
+709,0,Beijing shuts roads; playgrounds amid heavy smog after coal spike,Highly unstable,8,8,8,1,1,0,0,1,1,0,0,1,0,0,1,0,0,1,1
+1517,0,Kolkata: Tests for swine flu; other virals punch a hole in patients' pockets,Highly unstable,8,8,8,1,1,0,1,1,1,0,0,1,0,0,0,0,1,0,1
+57,1,Economic slowdown impacts healthcare industry too; doctors accept less number of patients after imposition of section 144,Highly unstable,9,7,8,1,0,0,0,1,1,0,1,0,1,1,0,0,1,1,1
+782,0,Dubai; Singapore & in Chandigarh soon: Climate resilient garden with world flowers,Highly unstable,9,7,8,0,0,1,0,1,0,1,1,1,1,0,1,0,0,0,0
+1217,0,Sarika to get exposed; Ishita back in the house in Ye Hai Mohabbatein,Highly unstable,9,7,8,1,0,0,1,0,1,0,0,0,0,1,0,0,1,1,1
+1506,0,Pakistan army begins preparations for conflict; tells hospitals to be ready,Highly unstable,9,7,8,1,0,0,1,0,1,0,0,0,1,0,0,0,1,1,1
+71,1,Arvind Kejriwal To Inaugurate Covid 3rd Wave,Highly unstable,10,6,8,1,0,1,1,0,0,0,1,1,0,1,0,1,1,1,1
+2,1,"Man Starts Liking Modi, BJP, and RSS After Taking Vaccine",Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+4,0,Law ministry wants comprehensive review of criminal justice system,Always correct,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+5,1,Arnab Goswami to feature Dawood Ibrahim’s empty chair on The Newshour,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+7,0,Randeep Hooda; Kajal Aggarwal attend a trailer launch in Mumbai,Always correct,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+8,1,Pakistani engineer invents self-exploding TV that self-destructs whenever India beats Pakistan,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+9,1,ISIS Gets Trolled After The Journalist They Behead Turns Out To Be A Cake,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+10,1,Pakistan Confesses Multiple Surgical Strikes On It During UPA’s Rule,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+11,1,Jairam Ramesh  to sell Carbon Credits to monetize ongoing Air India strike- Left lauds move »,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+12,0,Hathras SP; 4 others suspended; village sealed off for second day,Always correct,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+14,1,"Arvind Kejriwal Launches New App For Delhi Visitors To Mark Themselves Safe From Increasing Pollution, Potholes, Water Logging And Protests",Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+16,1,Man arrested for not tweeting ‘best CM’ after taking money from the CM,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+19,0,UP: 10 dead after vehicle carrying pilgrims falls into ditch in Pilibhit,Always correct,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+20,1,Kejriwal Govt Launches Odd-Even Formula to Save People From Increasing Air Pollution. Asks Delhites To Breath On Odd-Even Days According To Their Birth Date,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+21,1,Shashi Tharoor to use 3-D hologram technology to entertain multiple women at once,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+24,1,Ranvijay Singha Removed From Roadies For Promoting Education At Shark Tank India,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+25,0,Congress leaders urge Rahul Gandhi to revamp party organization,Always correct,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+29,0,Odisha Cricket Association expects good turnout at WC matches,Always correct,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+31,0,HC directs Haryana; Punjab to set up more labs to test drugs,Always correct,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+34,0,Supreme Court reserves order on Puri heritage work for a day,Always correct,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+40,1,Army Chief’s DOB issue resolved after Rajniti Prasad shreds Govt’s 1950 certificate »,Always correct,16,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1

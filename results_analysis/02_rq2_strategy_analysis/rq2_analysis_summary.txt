@@ -1,0 +1,48 @@
+================================================================================
+RQ2 — DEMONSTRATION-SELECTION STRATEGY ANALYSIS
+================================================================================
+
+PRIMARY METRIC
+--------------------------------------------------------------------------------
+Positive-class F1 (sarcasm = label 1) was used as the primary performance metric.
+All strategy comparisons use the same 1,618 test instances, enabling paired evaluation.
+
+PEAK OBSERVED PERFORMANCE
+--------------------------------------------------------------------------------
+Random: 1-shot, F1 = 79.05%
+Relevant: 5-shot, F1 = 84.46%
+Relevant+Diverse: 3-shot, F1 = 84.63%
+
+OBSERVED STRATEGY DIFFERENCES
+--------------------------------------------------------------------------------
+Relevant vs Random:
+  The observed F1 difference was positive at all five shot sizes.
+  Largest observed difference: +6.13 percentage points at 5-shot.
+
+Relevant+Diverse vs Random:
+  The observed F1 difference was positive at all five shot sizes.
+  Largest observed difference: +6.02 percentage points at 3-shot.
+
+Relevant+Diverse vs Relevant:
+  Observed F1 differences were small across all five shot sizes.
+  The paired statistical analysis does not establish a significant difference after Holm correction.
+
+PAIRED STATISTICAL TESTING
+--------------------------------------------------------------------------------
+Relevant vs Random: 0/5 shot levels significant after Holm correction.
+Relevant+Diverse vs Random: 0/5 shot levels significant after Holm correction.
+Relevant+Diverse vs Relevant: 0/5 shot levels significant after Holm correction.
+
+INTERPRETATION
+--------------------------------------------------------------------------------
+The results show an observed positive-class F1 advantage for both relevance-based demonstration-selection strategies relative to random selection across all tested shot sizes. The advantage is small at 1-shot and becomes substantially larger from 3-shot onward.
+
+After Holm correction across the 15 paired comparisons, both Relevant and Relevant+Diverse differ significantly from Random at 3-, 5-, 10-, and 20-shot. At 1-shot, neither comparison is significant after correction, and the corresponding bootstrap confidence intervals include zero.
+
+The comparison between Relevant+Diverse and Relevant does not show a significant paired correctness difference at any tested shot level after Holm correction. The observed F1 differences between these two strategies are comparatively small. Consequently, the RQ2 evidence more clearly supports the role of demonstration relevance relative to random selection than an additional measurable benefit from the diversity component under the tested conditions.
+
+Together with RQ1, these results indicate that demonstration quantity and demonstration-selection strategy interact with performance: increasing the number of demonstrations does not produce a monotonic increase in positive-class F1, while relevance-based selection produces larger gains than random selection at the higher tested shot levels.
+
+================================================================================
+RQ2 ANALYSIS COMPLETE
+================================================================================

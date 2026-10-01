@@ -1,0 +1,17 @@
+strategy,shot_size,sarcasm_f1,sarcasm_f1_percent
+Zero-shot,0,0.744786,74.478649
+Random,1,0.790537,79.053664
+Relevant,1,0.804947,80.494660
+Relevant+Diverse,1,0.801347,80.134680
+Random,3,0.786102,78.610206
+Relevant,3,0.840909,84.090909
+Relevant+Diverse,3,0.846320,84.632035
+Random,5,0.783298,78.329810
+Relevant,5,0.844613,84.461289
+Relevant+Diverse,5,0.838675,83.867521
+Random,10,0.789446,78.944591
+Relevant,10,0.834848,83.484768
+Relevant+Diverse,10,0.834737,83.473684
+Random,20,0.780164,78.016360
+Relevant,20,0.830801,83.080147
+Relevant+Diverse,20,0.824324,82.432432

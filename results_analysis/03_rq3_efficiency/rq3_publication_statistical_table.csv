@@ -1,0 +1,15 @@
+A_strategy,A_shots,B_strategy,B_shots,F1 difference (pp),95% CI lower (pp),95% CI upper (pp),Holm-adjusted p,significant_holm
+Relevant,1,Random,3,1.88,0.16,3.57,0.012511502006289442,True
+Relevant,1,Random,5,2.16,0.51,3.81,0.001045374428357601,True
+Relevant,1,Random,10,1.55,-0.03,3.13,0.004893071794156932,True
+Relevant,1,Random,20,2.48,0.87,4.08,3.761314295699453e-06,True
+Relevant+Diverse,1,Random,3,1.52,-0.2,3.2,0.015415582833171506,True
+Relevant+Diverse,1,Random,5,1.8,0.12,3.47,0.004893071794156932,True
+Relevant+Diverse,1,Random,10,1.19,-0.4,2.76,0.012511502006289442,True
+Relevant+Diverse,1,Random,20,2.12,0.51,3.73,3.0568833767354416e-05,True
+Relevant,3,Random,5,5.76,4.24,7.35,1.2643473368563614e-12,True
+Relevant,3,Random,10,5.15,3.68,6.66,7.183713932324621e-11,True
+Relevant,3,Random,20,6.07,4.62,7.58,4.678985546867508e-17,True
+Relevant+Diverse,3,Random,5,6.3,4.79,7.87,9.993658005625952e-15,True
+Relevant+Diverse,3,Random,10,5.69,4.22,7.18,9.771740929286554e-13,True
+Relevant+Diverse,3,Random,20,6.62,5.17,8.08,6.36626904222861e-20,True

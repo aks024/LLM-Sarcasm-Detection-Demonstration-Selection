@@ -1,0 +1,4 @@
+strategy,conditions,mean_accuracy_pct,mean_recovery_rate_pct,mean_recovered_errors,mean_new_errors,mean_fp_recovery,mean_fn_recovery
+Random,5,19.594594594594593,5.483870967741935,6.8,1.8,6.0,0.8
+Relevant,5,20.810810810810814,7.419354838709677,9.2,2.4,8.8,0.4
+Relevant+Diverse,5,19.324324324324323,4.838709677419355,6.0,1.4,5.2,0.8
